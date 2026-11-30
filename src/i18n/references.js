@@ -238,7 +238,7 @@ export const REFERENCES = {
     { text: 'Chow KU, Luxembourg B, Seifried E, Bonig H. Spleen Size Is Significantly Influenced by Body Height and Sex: Establishment of Normal Values for Spleen Size at US with a Cohort of 1200 Healthy Individuals. Radiology. 2016;279(1):306-313.', doi: '10.1148/radiol.2015150887' },
   ],
   cholangiocarcinoma: [
-    'Lee DH, Kim B, Lee ES, Kim HJ, Min JH, Lee JM, et al. Radiologic Evaluation and Structured Reporting Form for Extrahepatic Bile Duct Cancer: 2019 Consensus Recommendations from the Korean Society of Abdominal Radiology. Korean J Radiol. 2021;22(1):41-62.',
+    { text: 'Lee DH, Kim B, Lee ES, Kim HJ, Min JH, Lee JM, et al. Radiologic Evaluation and Structured Reporting Form for Extrahepatic Bile Duct Cancer: 2019 Consensus Recommendations from the Korean Society of Abdominal Radiology. Korean J Radiol. 2021;22(1):41-62.', doi: '10.3348/kjr.2019.0803' },
   ],
   pancreaticCyst: [
     { text: 'Megibow AJ, Baker ME, Morgan DE, Kamel IR, Sahani DV, Newman E, Brugge WR, Berland LL, Pandharipande PV. Management of Incidental Pancreatic Cysts: A White Paper of the ACR Incidental Findings Committee. J Am Coll Radiol. 2017;14(7):911-923.', doi: '10.1016/j.jacr.2017.03.010' },
@@ -281,7 +281,7 @@ export const REFERENCES = {
     { text: 'Qanadli SD, El Hajjam M, Vieillard-Baron A, et al. New CT index to quantify arterial obstruction in pulmonary embolism: comparison with angiographic index and echocardiography. AJR Am J Roentgenol. 2001;176(6):1415-1420.', doi: '10.2214/ajr.176.6.1761415' },
     { text: 'Mastora I, Remy-Jardin M, Masson P, et al. Severity of acute pulmonary embolism: evaluation of a new spiral CT angiographic score in correlation with echocardiographic data. Eur Radiol. 2003;13(1):29-35.', doi: '10.1007/s00330-002-1515-y' },
     { text: 'Albrecht MH, Bickford MW, Nance JW Jr, et al. State-of-the-art pulmonary CT angiography for acute pulmonary embolism. AJR Am J Roentgenol. 2017;208(3):495-504.', doi: '10.2214/AJR.16.17202' },
-    'Koweek LM, et al. PE-RADS: a proposed structured reporting system for CT pulmonary angiography in suspected acute pulmonary embolism. Radiology. 2026 (in press).',
+    { text: 'Koweek LM, Agarwal P, Brosnahan S, Bhalla S, et al. Pulmonary Embolism Reporting and Data System (PE-RADS) v2026 for the Diagnosis of Acute Pulmonary Embolism on CT and MR Angiography. Radiology. 2026;320(1):e252721.', doi: '10.1148/radiol.252721' },
   ],
   pancreatitisAtlanta: [
     { text: 'Banks PA, Bollen TL, Dervenis C, et al. Classification of acute pancreatitis—2012: revision of the Atlanta classification and definitions by international consensus. Gut. 2013;62(1):102-111.', doi: '10.1136/gutjnl-2012-302779' },
