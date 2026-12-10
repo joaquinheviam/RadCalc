@@ -1,4 +1,4 @@
-export const REPORT_EMAIL = 'drjoaquinhevia@gmail.com';
+export const REPORT_EMAIL = 'contacto@radiocalc.app';
 // Cuenta de Instagram según idioma: @radiocalcclinical (ES) y @radiocalc_en (EN).
 export const INSTAGRAM = {
   es: { handle: '@radiocalcclinical', url: 'https://www.instagram.com/radiocalcclinical/' },

@@ -60,7 +60,7 @@ export default {
     howToUse: 'How it works & cutoffs',
     viewFullAlgorithm: 'View full algorithm',
     copyEmail: 'Copy email',
-    emailCopiedOk: 'Email copied to clipboard: drjoaquinhevia@gmail.com',
+    emailCopiedOk: 'Email copied to clipboard: contacto@radiocalc.app',
     yes: 'Yes',
     no: 'No',
     optional: 'optional',

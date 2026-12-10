@@ -60,7 +60,7 @@ export default {
     howToUse: 'Cómo se usa y puntos de corte',
     viewFullAlgorithm: 'Ver algoritmo completo',
     copyEmail: 'Copiar correo',
-    emailCopiedOk: 'Correo copiado al portapapeles: drjoaquinhevia@gmail.com',
+    emailCopiedOk: 'Correo copiado al portapapeles: contacto@radiocalc.app',
     yes: 'Sí',
     no: 'No',
     optional: 'opcional',
