@@ -7,11 +7,12 @@ import DonationButton from './DonationButton.jsx';
 import Changelog from './Changelog.jsx';
 import AboutInfo from './AboutInfo.jsx';
 import Sponsors from './Sponsors.jsx';
+import LegalInfo, { legalFromHash } from './LegalInfo.jsx';
 import { OPEN_EVENT as OPEN_LANG_PROMPT_EVENT } from '../../hooks/useLanguageRequestPrompt.js';
 
 export default function SiteFooter() {
   const { t, lang } = useLang();
-  const [openModal, setOpenModal] = useState(null); // null | 'changelog' | 'about' | 'sponsors'
+  const [openModal, setOpenModal] = useState(legalFromHash); // null | 'changelog' | 'about' | 'sponsors' | 'terms' | 'privacy' | 'permission'
   return (
     <footer className="mt-10 pt-6 border-t border-slate-200 dark:border-slate-800 space-y-4 text-center">
       <DonationButton />
@@ -49,6 +50,9 @@ export default function SiteFooter() {
       {openModal === 'about' && <AboutInfo onClose={() => setOpenModal(null)} />}
       {openModal === 'sponsors' && (
         <Sponsors onClose={() => setOpenModal(null)} onOpenAbout={() => setOpenModal('about')} />
+      )}
+      {['terms', 'privacy', 'permission'].includes(openModal) && (
+        <LegalInfo view={openModal} onView={setOpenModal} onClose={() => setOpenModal(null)} />
       )}
       <div data-nosnippet="" className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed max-w-sm mx-auto">
         {t.common.disclaimer}
@@ -100,6 +104,17 @@ export default function SiteFooter() {
         >
           <IconCopy size={16} />
           {t.common.copyEmail}
+        </button>
+      </div>
+      <div className="flex items-center justify-center gap-4 flex-wrap">
+        <button type="button" onClick={() => setOpenModal('terms')} className="text-xs text-slate-500 dark:text-slate-400 underline hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+          {t.legal.termsButton}
+        </button>
+        <button type="button" onClick={() => setOpenModal('privacy')} className="text-xs text-slate-500 dark:text-slate-400 underline hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+          {t.legal.privacyButton}
+        </button>
+        <button type="button" onClick={() => setOpenModal('permission')} className="text-xs text-slate-500 dark:text-slate-400 underline hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+          {t.legal.permissionButton}
         </button>
       </div>
       <p className="text-xs text-slate-500 dark:text-slate-400">{t.common.copyright}</p>

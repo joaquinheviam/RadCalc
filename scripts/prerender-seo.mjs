@@ -165,6 +165,17 @@ const llms = [
   'Cada página de calculadora está en español (/es/) e inglés (/en/). Las marcadas con "criterios en texto" incluyen en el HTML, sin necesidad de JavaScript, la sección "Criterios y referencias": sistema, versión, organismo, a quién aplica, variables, reglas completas, resultados posibles, referencias y fecha de última actualización.',
   'Pages marked "criteria in text" include, in the HTML and without JavaScript, the "Criteria and references" section.',
   '',
+  '## Términos de uso / Terms of use',
+  '',
+  es.legal.termsSections[1].p,
+  es.legal.termsSections[2].p,
+  '',
+  en.legal.termsSections[1].p,
+  en.legal.termsSections[2].p,
+  '',
+  `- [Licencia / License](${SEO_BASE_URL}/LICENSE.txt)`,
+  `- [Solicitar permiso](${SEO_BASE_URL}/es/#permiso) · [Request permission](${SEO_BASE_URL}/en/#permiso) · contacto@radiocalc.app`,
+  '',
 ];
 for (const catKey of categoryOrder) {
   const items = calculators.filter((cc) => cc.catKey === catKey);

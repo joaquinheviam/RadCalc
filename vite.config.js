@@ -146,7 +146,7 @@ export default defineConfig({
         navigateFallback: `${BASE_PATH}index.html`,
         // Archivos que no son la app: si se abren en el navegador con el SW
         // instalado, deben llegar tal cual y no como la portada.
-        navigateFallbackDenylist: [/\/sitemap\.xml$/, /\/robots\.txt$/, /\/llms(-full)?\.txt$/, /\/google[^/]*\.html$/],
+        navigateFallbackDenylist: [/\/sitemap\.xml$/, /\/LICENSE\.txt$/, /\/robots\.txt$/, /\/llms(-full)?\.txt$/, /\/google[^/]*\.html$/],
         // Las capturas de pantalla solo las usa el diálogo de instalación
         // (manifest), no la app: no hace falta precachearlas.
         globIgnores: ['**/screenshots/**', '**/google*.html', 'og-image.png'],

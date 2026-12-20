@@ -38,6 +38,9 @@ for (const lang of LANGS) {
   }
 }
 
+// Licencia y términos en texto plano (scripts/postbuild.mjs la copia a dist/).
+urls.push({ loc: `${BASE_URL}/LICENSE.txt`, lastmod: '2026-12-20' });
+
 const body = urls
   .map(({ loc, lastmod }) => `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n  </url>`)
   .join('\n');
@@ -46,4 +49,4 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
 
 const outPath = join(__dirname, '..', 'public', 'sitemap.xml');
 writeFileSync(outPath, xml);
-console.log(`sitemap.xml generado con ${urls.length} URLs (${LANGS.length} idiomas x ${calculators.length} calculadoras + portada de cada idioma).`);
+console.log(`sitemap.xml generado con ${urls.length} URLs (${LANGS.length} idiomas x ${calculators.length} calculadoras + portada de cada idioma + licencia).`);

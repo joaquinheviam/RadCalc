@@ -1,3 +1,6 @@
+# Contenido protegido: reutilizar código, textos o diseño requiere autorización escrita.
+# Protected content: reusing code, texts or design requires written authorization.
+# https://radiocalc.app/LICENSE.txt - contacto@radiocalc.app
 User-agent: *
 Allow: /
 

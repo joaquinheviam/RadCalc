@@ -12,6 +12,11 @@ import { dirname, join } from 'node:path';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const distDir = join(__dirname, '..', 'dist');
+
+// La licencia queda pública en /LICENSE.txt: la enlazan el sitemap, robots.txt,
+// llms.txt y los metadatos de index.html.
+if (existsSync(distDir)) copyFileSync(join(__dirname, '..', 'LICENSE'), join(distDir, 'LICENSE.txt'));
+
 const src = join(distDir, 'index.html');
 const dest = join(distDir, '404.html');
 
