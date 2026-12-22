@@ -24,3 +24,4 @@ export { default as IconExternalLink } from './IconExternalLink.jsx';
 export { default as IconGlobe } from './IconGlobe.jsx';
 export { default as IconMaximize } from './IconMaximize.jsx';
 export { default as IconEye } from './IconEye.jsx';
+export { default as IconPrinter } from './IconPrinter.jsx';

@@ -3,7 +3,7 @@
 // correo que la persona manda desde su propia cuenta.
 const FIELDS = ['name', 'email', 'institution', 'country', 'useType', 'beds', 'users', 'commercial', 'content', 'purpose'];
 
-export const EMPTY_REQUEST = Object.fromEntries(FIELDS.map((f) => [f, '']));
+export const EMPTY_REQUEST = { ...Object.fromEntries(FIELDS.map((f) => [f, ''])), wantsPrint: false };
 
 // El tamaño del hospital solo se pide si el uso es hospitalario.
 const activeFields = (form) => FIELDS.filter((f) => f !== 'beds' || form.useType === 'hospital');
@@ -29,6 +29,8 @@ export function buildRequest(form, t) {
     return form[f].trim();
   };
   const lines = activeFields(form).map((f, i) => `${i + 1}. ${c[f]}\n${value(f)}`);
+  // Casilla opcional: queda registrada la respuesta, sea sí o no.
+  lines.push(`${lines.length + 1}. ${c.wantsPrintMail}\n${form.wantsPrint ? t.common.yes : t.common.no}`);
   return {
     subject: `${c.mailSubject} (${form.institution.trim()})`,
     body: [c.mailGreeting, c.mailIntro, ...lines, c.mailClosing].join('\n\n'),

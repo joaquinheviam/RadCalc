@@ -28,6 +28,9 @@ for (const lang of ['es', 'en']) {
     assert.ok(subject.includes('Hospital X'));
     for (const v of ['Ana Pérez', 'ana@hospital.cl', 'Chile', '400', '25', 'TI-RADS', 'Intranet']) assert.ok(body.includes(v), v);
     assert.ok(!/undefined/.test(subject + body));
+    const { wantsPrintMail } = STRINGS[lang].legal, { yes, no } = STRINGS[lang].common;
+    assert.ok(body.includes(`${wantsPrintMail}\n${no}`), 'registra el no');
+    assert.ok(buildRequest({ ...full, wantsPrint: true }, STRINGS[lang]).body.includes(`${wantsPrintMail}\n${yes}`), 'registra el sí');
     const other = buildRequest({ ...full, useType: 'company' }, STRINGS[lang]).body;
     assert.ok(!other.includes(STRINGS[lang].legal.beds), 'sin camas si no es hospital');
   });
