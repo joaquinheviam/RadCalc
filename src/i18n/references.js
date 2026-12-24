@@ -325,7 +325,7 @@ export const REFERENCES = {
   ],
   ildClassifier: [
     { text: 'Podolanczuk AJ, Hunninghake GM, et al. Approach to the Evaluation and Management of Interstitial Lung Abnormalities: An Official American Thoracic Society Clinical Statement. Am J Respir Crit Care Med. 2025;211(7):1132-1155.', doi: '10.1164/rccm.202505-1054ST' },
-    'Ryerson CJ, Wells AU, Richeldi L, et al. A Consensus Nomenclature and Classification for Fibrotic and Inflammatory Interstitial Lung Diseases: An Official ERS/ATS Statement. Eur Respir J / Am J Respir Crit Care Med. 2025.',
+    { text: 'Ryerson CJ, Adegunsoye A, Piciucchi S, et al. Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement. Eur Respir J. 2025;66(6):2500158.', doi: '10.1183/13993003.00158-2025' },
     { text: 'Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline. Am J Respir Crit Care Med. 2022;205(9):e18-e47.', doi: '10.1164/rccm.202202-0399ST' },
     { text: 'Dulcich G, Mestas Núñez M, Bang TJ, Zuccarino F, Perez-Johnston R, Cool C, Vargas D. Imaging Findings of Smoking-related Pulmonary Parenchymal Disease. RadioGraphics. 2026;46(6):e250167.', doi: '10.1148/rg.250167' },
     { text: 'Chung JH, Cox CW, Montner SM, et al. CT Features of the Usual Interstitial Pneumonia Pattern: Differentiating Connective Tissue Disease-Associated Interstitial Lung Disease from Idiopathic Pulmonary Fibrosis. AJR Am J Roentgenol. 2018;210(2):307-313.', doi: '10.2214/AJR.17.18384' },
